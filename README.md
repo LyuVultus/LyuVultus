@@ -20,7 +20,7 @@ Focus:
   - Cybersecurity Student
   - Member Vultus Arcani
   - Member RaToS
-  - Founder HypePay Gateway
+  - Adm and Sub-founder in HypePay Gateway
 ```
 
 <div align="center">
